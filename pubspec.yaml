@@ -31,7 +31,7 @@ dependencies:
   #!! UI ===================
   # ======= icons ==========
   unicons: ^2.0.2
-  cupertino_icons: ^1.0.3
+  cupertino_icons: ^2.0.0
   # ======= Widget ==========
   another_flushbar: ^1.10.23
   material_dialog: ^1.0.0-nullsafety.1
